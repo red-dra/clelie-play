@@ -1,0 +1,243 @@
+:root {
+  color-scheme: dark;
+  --mint: #83f6e4;
+  --muted: #b4bed7;
+  --line: #28324a;
+  background: #0b1021;
+  color: #f8f9ff;
+  font:
+    16px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+p,
+dl,
+dd {
+  margin: 0;
+}
+.wrap {
+  width: min(1180px, 88%);
+  margin: auto;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--mint);
+}
+header,
+nav,
+.brand,
+.button,
+.actions,
+footer,
+.host,
+dl div {
+  display: flex;
+  align-items: center;
+}
+header,
+footer,
+dl div,
+.host {
+  justify-content: space-between;
+}
+header {
+  height: 78px;
+}
+.brand {
+  gap: 0.5rem;
+  font-size: 1.6rem;
+  font-weight: 750;
+  letter-spacing: -0.055em;
+}
+nav,
+footer {
+  color: #d4ddf7;
+  font-size: 0.94rem;
+  gap: 2rem;
+  font-weight: 550;
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #090e20;
+}
+.hero img,
+.hero:after {
+  position: absolute;
+  z-index: -2;
+  inset: 0 0 0 auto;
+  width: 75%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+.hero:after {
+  content: '';
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #090e20 0%, #090e20d6 10%, transparent 45%),
+    linear-gradient(0deg, #090e20ab, transparent 28%);
+}
+.hero .wrap {
+  padding: clamp(68px, 7vw, 112px) 0;
+}
+.eyebrow {
+  color: var(--mint);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.155em;
+}
+h1,
+h2 {
+  letter-spacing: -0.06em;
+  line-height: 1.04;
+}
+h1 {
+  font-size: clamp(5rem, 8.6vw, 8.6rem);
+  line-height: 0.89;
+  margin: 0.22em 0 0.23em;
+}
+h1 span {
+  color: var(--mint);
+}
+p {
+  color: #dce4f9;
+  font-size: 1.13rem;
+  max-width: 35em;
+}
+.hero p {
+  max-width: min(34vw, 400px);
+  text-shadow: 0 1px 8px #070c19;
+}
+.actions {
+  gap: 12px;
+  margin: 30px 0 14px;
+  flex-wrap: wrap;
+}
+.button {
+  background: #11182ad9;
+  border: 1px solid #ffffff47;
+  padding: 0.9rem 1.5rem;
+  font-weight: 650;
+  border-radius: 12px;
+  gap: 0.65rem;
+  justify-content: center;
+}
+.primary {
+  background: var(--mint);
+  color: #092137;
+  border-color: transparent;
+}
+.primary:hover {
+  color: #051527;
+  background: white;
+}
+small,
+.muted,
+footer {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.guide {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 10%;
+  align-items: center;
+  padding: 76px 0;
+}
+h2 {
+  font-size: clamp(2.1rem, 3.3vw, 3.2rem);
+  margin: 14px 0 20px;
+}
+.muted,
+.host small {
+  display: block;
+  margin-top: 16px;
+  max-width: 36em;
+}
+dl div {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+dd {
+  color: var(--mint);
+  font:
+    600 0.95rem ui-monospace,
+    monospace;
+}
+.host,
+footer {
+  border-top: 1px solid var(--line);
+  gap: 24px;
+}
+.host {
+  padding: 62px 0;
+  flex-wrap: wrap;
+}
+footer {
+  padding: 30px 0;
+}
+@media (max-width: 850px) {
+  .hero img,
+  .hero:after {
+    width: 100%;
+    height: clamp(320px, 66vw, 470px);
+    top: 0;
+    object-position: 50% 50%;
+  }
+  .hero:after {
+    background: linear-gradient(0deg, #090e20 1%, transparent 33%);
+  }
+  .hero .wrap {
+    padding: clamp(290px, 61vw, 437px) 0 40px;
+  }
+  h1 {
+    font-size: clamp(2.9rem, 12.5vw, 5rem);
+    line-height: 1;
+  }
+  h1 br {
+    display: none;
+  }
+  .hero p {
+    max-width: 32em;
+  }
+  .guide {
+    display: block;
+    padding: 44px 0;
+  }
+  dl {
+    margin-top: 26px;
+  }
+  header {
+    height: 66px;
+  }
+  nav {
+    gap: 14px;
+    font-size: 0.82rem;
+  }
+  .button {
+    font-size: 0.92rem;
+    padding: 0.85rem 1.05rem;
+  }
+  .brand {
+    font-size: 1.3rem;
+  }
+  .brand img {
+    width: 26px;
+  }
+  .host {
+    padding: 42px 0;
+  }
+}
