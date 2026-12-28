@@ -4,7 +4,7 @@
 
 ## Live crew on Apple silicon Mac
 
-[Get the Mac preview](https://github.com/Ismail-Mokoena/clelie-play/releases/tag/v0.1.0-alpha.2) and extract the folder. Run **./clelie** in Terminal in that folder, select your models and choose **F6 → Walk 3D → Meet your models**. Each model can choose its own character. Ask the whole crew or message one character directly.
+[Get the Mac preview](https://github.com/Ismail-Mokoena/clelie-play/releases/tag/v0.1.0-alpha.3) and extract the folder. Run **./clelie** in Terminal in that folder, select your models and choose **F6 → Walk 3D → Meet your models**. Each model can choose its own character. Ask the whole crew or message one character directly.
 
 Group chat calls every joined model and can consume paid quota. Expand the names under an answer to read individual contributions. Check **Activity** for token counts, context usage and each model’s share. **Tasks** lets you schedule recurring work while the host is open.
 
