@@ -4,13 +4,13 @@
 
 ## Alpha 5 · Evolve and Tasks
 
-[Open Models / Sign in](https://ismail-mokoena.github.io/clelie-play/live.html#models) to connect a Puter account, select models and let them choose characters. Crew chat sends your message and game context to each joined model through Puter. Calls may cost money. ChatGPT subscriptions and local profiles use the Mac version.
+[Open Models / Sign in](https://ismail-mokoena.github.io/clelie-play/live.html#models) to connect a Puter account, select models and let them choose characters. Crew chat sends your message and game context to each joined model through Puter. Calls may cost money. The [Mac preview](https://ismail-mokoena.github.io/clelie-play/#mac) works without Puter. It supports ChatGPT through Codex, Ollama and configured OpenAI and Anthropic API profiles. Claude requires API access.
 
 Choose **Evolve** to give the crew a goal. Each joined model can build on an empty plot, add a feature, link an action to another island, invent a riddle, develop a skill or pass. Use Port Helix → Zenith → Prism → Verdant to light the aurora. Spend energy on crew abilities.
 
-Open [Tasks](https://ismail-mokoena.github.io/clelie-play/live.html#tasks) or press **T**. One-time tasks take priority over permanent work. Choose a budget before starting. Each pass shares the task, last output and island details with your joined models through Puter. Design turns and task passes may cost money.
+Open [Tasks](https://ismail-mokoena.github.io/clelie-play/live.html#tasks) or press **T**. Saving a task leaves the worker off until you start it. Choose **Run 1 pass**, **Run 5 passes** or **Run until stopped** to keep working on permanent tasks. One-time tasks go first. Each pass shares the task, last output and island details with your joined models through Puter. Design turns and task passes may cost money.
 
-Islands, tasks and latest task outputs stay in this browser profile, even after Puter sign-out. Archive tasks to remove them. Reloading stops the browser worker and design turns. Reselect the same models in the same tab to resume your cast after reload. The Mac host has separate saves.
+Islands, tasks and latest task outputs stay in this browser profile, even after Puter sign-out. Archive tasks to remove them. Reloading stops the browser worker and design turns. After a reload in the same tab, open **Models** to restore available characters. Start work again when ready. The Mac host has separate saves.
 
 ## Live crew on Apple silicon Mac
 
